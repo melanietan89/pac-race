@@ -1,0 +1,17 @@
+{
+  "name": "pac-race",
+  "version": "1.0.0",
+  "description": "PAC RACE — realtime multiplayer maze-tracing party game (host screen + phone controllers).",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "ws": "^8.21.1"
+  },
+  "license": "MIT"
+}
